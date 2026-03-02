@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ประวัติของพวกเรา - วัฒโนทัยพายัพ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* โค้ด CSS สำหรับจัดรูปแบบ */
+    body {
+      font-family: "Sarabun", sans-serif;
+      margin: 0;
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      margin: 0;
+      color: #0d81a5ff;
+      font-size: 2.5em;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #2a2a72;
+      border-bottom: 3px solid #74ebd5;
+      padding-bottom: 8px;
+      margin-top: 25px;
+    }
+
+    /* รูปโปรไฟล์ */
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 25px auto;
+      object-fit: cover;
+      border: 5px solid #0d81a5ff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    
+    /* ส่วนแสดงรูปภาพงานอดิเรก */
+    .hobbies-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .hobbies-gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid #ACB6E5;
+      transition: transform 0.3s;
+    }
+
+    .hobbies-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #fff;
+      background-color: #2a2a72;
+      margin-top: 50px;
+    }
+
+    /* ปุ่มทักทาย */
+    button {
+      background-color: #2a2a72;
+      color: white;
+      padding: 15px 30px; 
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1.2em; 
+      transition: background-color 0.3s ease, transform 0.2s;
+      display: block;
+      width: 100%;
+      margin-top: 25px;
+      box-sizing: border-box;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #0d81a5ff;
+      transform: translateY(-2px);
+    }
+    
+    p strong {
+      color: #2a2a72;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ประวัติของพวกเรา 🧑‍🤝‍🧑</h1>
+  </header>
+
+    <section>
+    <img src="JET.jpg" alt="รูปโปรไฟล์ ด.ช.นัทพงษ์" class="profile-pic">
+    <h2>ข้อมูลส่วนตัว ✨</h2>
+    <p><strong>ชื่อ:</strong> ด.ช.นัทพงษ์ ทาวรรณะ</p>
+    <p><strong>วันเกิด:</strong> 18 กุมภาพันธ์ 2011</p>
+    <p><strong>อาชีพ:</strong> นักเรียน</p>
+    <p><strong>ที่อยู่:</strong> เชียงใหม่</p>
+
+    <h2>การศึกษา 📚</h2>
+    <ul>
+      <li>มัธยมศึกษา: โรงเรียนวัฒโนทัยพายัพ</li>
+    </ul>
+
+    <h2>งานอดิเรก 🎮⚽</h2>
+    <p>เล่นเกม เล่นกีฬา</p>
+    
+    <div class="hobbies-gallery">
+      <img src="JET_game.jpg" alt="นัทพงษ์เล่นเกม" title="เล่นเกม"> 
+      <img src="JET_sport.jpg" alt="นัทพงษ์เล่นกีฬา" title="เล่นกีฬา">
+    </div>
+
+    <button onclick="sayHi('เจ็ตสกี')">คลิกเพื่อทักทาย เจ็ตสกี 👋</button>
+  </section>
+
+    <section>
+    <img src="NON.jpg" alt="รูปโปรไฟล์ ด.ช.จิรานนท์" class="profile-pic">
+    <h2>ข้อมูลส่วนตัว ✨</h2>
+    <p><strong>ชื่อ:</strong> ด.ช.จิรานนท์ สุรักษ์</p>
+    <p><strong>วันเกิด:</strong> 28 พฤศจิกายน 2011</p>
+    <p><strong>อาชีพ:</strong> นักเรียน</p>
+    <p><strong>ที่อยู่:</strong> เชียงใหม่</p>
+
+    <h2>การศึกษา 📚</h2>
+    <ul>
+      <li>มัธยมศึกษา: โรงเรียนวัฒโนทัยพายัพ</li>
+    </ul>
+
+    <h2>งานอดิเรก 🎮🏀</h2>
+    <p>เล่นเกม เล่นกีฬา</p>
+    
+    <div class="hobbies-gallery">
+      <img src="NON_game.jpg" alt="จิรานนท์เล่นเกม" title="เล่นเกม"> 
+      <img src="NON_sport.jpg" alt="จิรานนท์เล่นกีฬา" title="เล่นกีฬา">
+    </div>
+
+    <button onclick="sayHi('นนท์')">คลิกเพื่อทักทาย นนท์ 👋</button>
+  </section>
+
+    <section>
+    <img src="Thanapat.jpg" alt="รูปโปรไฟล์ ด.ช.ธนภัทร" class="profile-pic">
+    <h2>ข้อมูลส่วนตัว ✨</h2>
+    <p><strong>ชื่อ:</strong> ด.ช.ธนภัทร อุ่นเรือน</p>
+    <p><strong>วันเกิด:</strong> 30 พฤศจิกายน 2011</p>
+    <p><strong>อาชีพ:</strong> นักเรียน</p>
+    <p><strong>ที่อยู่:</strong> เชียงใหม่</p>
+
+    <h2>การศึกษา 📚</h2>
+    <ul>
+      <li>มัธยมศึกษา: โรงเรียนวัฒโนทัยพายัพ</li>
+    </ul>
+
+    <h2>งานอดิเรก 🎮🎧🎶</h2>
+    <p>เล่นเกม ฟังเพลง เล่นกีฬา เล่นดนตรีนิดหน่อย</p>
+    
+    <div class="hobbies-gallery">
+      <img src="Thanapat_game.jpg" alt="ธนภัทรเล่นเกม" title="เล่นเกม"> 
+      <img src="Thanapat_music.jpg" alt="ธนภัทรฟังเพลง" title="ฟังเพลง">
+      <img src="Thanapat_sport.jpg" alt="ธนภัทรเล่นกีฬา" title="เล่นกีฬา">
+    </div>
+
+    <button onclick="sayHi('อาชิ,อชิ')">คลิกเพื่อทักทาย อาชิ/อชิ 👋</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Our Biography Website. ขอขอบคุณโรงเรียนวัฒโนทัยพายัพ</p>
+  </footer>
+
+  <script>
+    function sayHi(name) {
+      alert("สวัสดีครับ! ผมชื่อเล่นชื่อ " + name + " ยินดีที่ได้รู้จักนะครับ 😊\n\n(ขอบคุณที่กดปุ่มทักทายครับ!)");
+    }
+  </script>
+</body>
+</html>
